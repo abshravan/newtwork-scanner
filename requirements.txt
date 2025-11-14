@@ -1,0 +1,14 @@
+# Network Scanner Requirements
+# Python 3.7+ required
+
+# No external dependencies required for basic functionality
+# All modules used are part of Python standard library:
+# - socket (network connections)
+# - threading (concurrent scanning)
+# - tkinter (GUI - usually pre-installed with Python)
+# - ipaddress (IP address handling)
+# - concurrent.futures (thread pool management)
+
+# Optional: Enhanced GUI appearance (uncomment if desired)
+# customtkinter>=5.0.0
+# pillow>=9.0.0
